@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+/* Background gradient */
+body {
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(124,140,255,0.15), transparent 60%),
+    radial-gradient(1000px 600px at 85% 0%, rgba(44,212,217,0.12), transparent 55%),
+    linear-gradient(180deg, #061323 0%, #0C1E36 100%);
+  color: #F1F6FF;
+}
+
+/* Glass + hover */
+.glass { 
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.16);
+  backdrop-filter: blur(10px);
+  border-radius: 1rem;
+}
+.hover-lift { transition: transform .25s ease, box-shadow .25s ease; }
+.hover-lift:hover { transform: translateY(-4px); box-shadow: 0 10px 30px rgba(44, 212, 217, 0.20); }
+
+/* Gold CTA */
+.gold-btn { 
+  background: linear-gradient(135deg, #F4B400, #e1a600);
+  color: #231a00; font-weight: 700;
+  border-radius: .8rem;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.gold-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(244, 180, 0, 0.25); }
+
+/* Keyframes */
+@keyframes fadeUp { from {opacity:0; transform:translateY(12px)} to {opacity:1; transform:translateY(0)} }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(44,212,217,.35); }
+  70% { box-shadow: 0 0 0 12px rgba(44,212,217,0); }
+  100% { box-shadow: 0 0 0 0 rgba(44,212,217,0); }
+}
+.fade-up { animation: fadeUp .6s ease both; }
+.float { animation: float 6s ease-in-out infinite; }
+.pulse-ring { animation: pulseRing 2.4s infinite; }
+
+/* Headline gradient */
+.text-gradient {
+  background: linear-gradient(90deg, #ffffff 0%, #7C8CFF 45%, #2CD4D9 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
