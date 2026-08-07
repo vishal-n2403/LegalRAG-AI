@@ -601,8 +601,8 @@ See the `LICENSE` file for complete details.
 **B.Tech Computer Science and Engineering**  
 Vellore Institute of Technology (VIT), Chennai
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/<your-github-username>)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](https://linkedin.com/in/<your-linkedin>)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/vishal-n2403)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](www.linkedin.com/in/vishal-n2403)
 
 </div>
 
