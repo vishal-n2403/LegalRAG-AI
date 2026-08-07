@@ -535,74 +535,16 @@ The framework provides a strong foundation for explainable legal AI and can be e
 
 ---
 
-# 🤝 Contributing
-
-Contributions are always welcome!
-
-If you'd like to improve this project:
-
-1. Fork the repository
-2. Create a new feature branch
-
-```bash
-git checkout -b feature/NewFeature
-```
-
-3. Commit your changes
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push the branch
-
-```bash
-git push origin feature/NewFeature
-```
-
-5. Open a Pull Request
-
----
-
-# 📚 Citation
-
-If you use this work in your research, please cite:
-
-```bibtex
-@project{HybridLegalRAG2025,
-  title={A Hybrid Knowledge Graph-Enhanced RAG Framework for Verifiable and Explainable Legal Assistance},
-  author={Hrithik Kumaran K.G. and Manoj Kumar S.R. and Vishal N},
-  year={2025},
-  institution={Vellore Institute of Technology, Chennai},
-  type={B.Tech Project}
-}
-```
-
----
-
-# 📄 License
-
-This project is released under the **MIT License**.
-
-Feel free to use, modify, and distribute this project for academic and research purposes.
-
-See the `LICENSE` file for complete details.
-
----
-
 # 👨‍💻 Author
 
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/<your-github-username>" width="120" style="border-radius:50%;" />
+<img src="https://avatars.githubusercontent.com/vishal-n2403" width="120" style="border-radius:50%;" />
 
 ## Vishal N
 
 **B.Tech Computer Science and Engineering**  
 Vellore Institute of Technology (VIT), Chennai
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?logo=github)](https://github.com/vishal-n2403)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin)](www.linkedin.com/in/vishal-n2403)
 
 </div>
 
